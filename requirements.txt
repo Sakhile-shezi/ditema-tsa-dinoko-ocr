@@ -1,0 +1,7 @@
+import cv2 → opencv-python
+
+import numpy (or import numpy as np) → numpy
+
+from PIL import Image → Pillow
+
+import matplotlib → matplotlib
